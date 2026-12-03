@@ -7,7 +7,7 @@
 **A beautiful, fast music player for your Jellyfin server.**
 Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offline listening, on every platform.
 
-[![Latest release](https://img.shields.io/github/v/release/g-nit/jellyamp?include_prereleases&sort=semver&label=release&color=8b5cf6)](https://github.com/g-nit/jellyamp/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/g-nit/jellyamp?sort=semver&label=release&color=8b5cf6)](https://github.com/g-nit/jellyamp/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/g-nit/jellyamp/total?color=0ea5e9)](https://github.com/g-nit/jellyamp/releases)
 [![Jellyfin 10.9+](https://img.shields.io/badge/Jellyfin-10.9%2B-AA5CC3?logo=jellyfin&logoColor=white)](https://jellyfin.org)
 
