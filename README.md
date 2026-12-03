@@ -132,7 +132,43 @@ The packages pull in the GStreamer plugins WebKitGTK needs for FLAC/AAC/Opus. If
 Download the `.apk` on your phone and open it. Allow installs from your browser if Android asks. The first time you play music, allow notifications so the playback controls appear on the lock screen.
 
 ### Docker
-A self-hosted web player, published for `amd64`, `arm64`, `arm/v7`, `arm/v6`, `386`, `ppc64le`, `s390x` and `riscv64`.
+A self-hosted web player you can open from any browser on your network. Images are published for `amd64`, `arm64`, `arm/v7`, `arm/v6`, `386`, `ppc64le`, `s390x` and `riscv64`, so it runs on PCs, NAS boxes and Raspberry Pis.
+
+#### Option 1: Docker Compose (recommended)
+
+1. Create a folder, for example `jellyamp`, and inside it a file named `docker-compose.yml` with this content:
+
+```yaml
+services:
+  jellyamp:
+    image: ghcr.io/g-nit/jellyamp:latest
+    container_name: jellyamp
+    ports:
+      - "8097:80"          # open http://<your-server>:8097 (change 8097 if it's taken)
+    environment:
+      # Optional: pre-fill your Jellyfin address on the sign-in screen
+      - JELLYAMP_SERVER=http://192.168.1.10:8096
+      # Optional: set to true to hide the "Change server" option
+      - JELLYAMP_LOCK_SERVER=false
+    restart: unless-stopped
+```
+
+2. Change `JELLYAMP_SERVER` to your Jellyfin address (or delete that line).
+3. Start it from that folder:
+
+```bash
+docker compose up -d
+```
+
+4. Open `http://<your-server-ip>:8097` and sign in with your Jellyfin account.
+
+To update later:
+
+```bash
+docker compose pull && docker compose up -d
+```
+
+#### Option 2: One command
 
 ```bash
 docker run -d --name jellyamp -p 8097:80 \
@@ -140,17 +176,13 @@ docker run -d --name jellyamp -p 8097:80 \
   --restart unless-stopped ghcr.io/g-nit/jellyamp:latest
 ```
 
-Or with Compose (see [`docker-compose.yml`](docker-compose.yml)):
+#### Synology (Container Manager)
 
-```yaml
-services:
-  jellyamp:
-    image: ghcr.io/g-nit/jellyamp:latest
-    ports: ["8097:80"]
-    environment:
-      - JELLYAMP_SERVER=http://192.168.1.10:8096
-    restart: unless-stopped
-```
+1. Open **Container Manager → Project → Create**.
+2. Name it `jellyamp`, pick a folder (e.g. `/docker/jellyamp`), choose **Create docker-compose.yml**, and paste the Compose file above.
+3. Click **Next → Done**. Then open `http://<your-nas-ip>:8097`.
+
+#### Settings
 
 | Variable | Default | Purpose |
 |---|---|---|

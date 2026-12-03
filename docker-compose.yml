@@ -1,0 +1,12 @@
+services:
+  jellyamp:
+    image: ghcr.io/g-nit/jellyamp:latest
+    container_name: jellyamp
+    ports:
+      - "8097:80"          # open http://<your-server>:8097 (change 8097 if it's taken)
+    environment:
+      # Optional: pre-fill your Jellyfin address on the sign-in screen
+      - JELLYAMP_SERVER=http://192.168.1.10:8096
+      # Optional: set to true to hide the "Change server" option
+      - JELLYAMP_LOCK_SERVER=false
+    restart: unless-stopped
