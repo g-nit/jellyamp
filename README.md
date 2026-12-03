@@ -108,7 +108,7 @@ Get the latest version from **[Releases](https://github.com/g-nit/jellyamp/relea
 |---|---|---|
 | Windows 10/11 (x64) | `Jellyamp_x.y.z_x64-setup.exe` | ARM64 build also available |
 | macOS 10.15+ | `Jellyamp_x.y.z_universal.dmg` | Intel and Apple Silicon |
-| Debian / Ubuntu | `Jellyamp_x.y.z_amd64.deb` | Also `arm64` and `armhf` |
+| Debian / Ubuntu | `Jellyamp_x.y.z_amd64.deb` | Also `arm64`. Raspberry Pi 32-bit: use Docker |
 | Fedora / openSUSE | `Jellyamp-x.y.z-1.x86_64.rpm` | |
 | Any Linux | `Jellyamp_x.y.z_amd64.AppImage` | |
 | Android 7.0+ | `Jellyamp_x.y.z_android.apk` | All phone CPUs in one file |
