@@ -63,9 +63,10 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
 - **Loudness leveling** using Jellyfin's own loudness analysis (Track / Album / Auto), with a limiter to prevent clipping
 - **10-band equalizer** with presets and a pre-amp
 - **Visualizers** (spectrum and waves) behind the Now Playing screen
-- **Time-synced lyrics**: tap a line to jump to it
+- **Time-synced lyrics**: tap a line to jump to it. On phones, tap the album cover to show them
 - Streaming quality from original/lossless down to 96 kbps
 - Drag-to-reorder queue, play next / add to queue, shuffle, repeat all / one
+- **Clear Up Next** empties the rest of the queue but keeps the current song playing
 - Your queue and position come back when you reopen the app
 - If a format won't play directly, Jellyamp automatically asks the server for an MP3 version
 - **Sleep timer**: stop after 15–90 minutes (the music fades out gently) or at the end of the current track
@@ -88,6 +89,7 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
 - Artist pages with popular tracks, albums, singles & EPs, appears on, similar artists and bio
 - Album pages with disc grouping, audio-quality badge (e.g. FLAC 24/96), more by the artist, similar albums
 - Love tracks, albums and artists; create playlists and add to them
+- **Menus for every track, album and artist**, with the cover and title on top: Play, Track Radio, Play Next, Add to… (queue, a new or existing playlist), Go to Album, Go to Artist, Love and Download
 - Colors from the album art drive the backgrounds and accents
 
 ### 🎨 Look & feel
@@ -106,6 +108,7 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
 
 ### 🖥️ Desktop & mobile
 - Compact borderless window (270 × 515) that switches to a full sidebar layout when you widen it
+- **Side by Side layout** for tablets and unfolded foldable phones: the player on one side, Up Next, lyrics or the equalizer on the other
 - Drag by the top edge, **right-click the top edge** for minimize / maximize / always-on-top / close
 - **Pull-down arrow** (or drag the player down) to go back
 - Mini player that stays on top
@@ -113,6 +116,8 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
 - **Keep the screen on** while music is playing
 - OS media keys and now-playing controls
 - **Android**: background playback with notification and lock-screen controls, Bluetooth and headset buttons
+- **Android back button and back swipe** step back one level at a time: a submenu, a menu, the player, the previous page. On Home the app goes to the background and the music keeps playing
+- On phones and touch screens, menus slide up from the bottom and can be **dragged down to close**
 
 ### 🔐 Sign-in
 A short **welcome setup** walks you through signing in, picking your music library and choosing your look and sound. Username & password or **Quick Connect**. Playback is reported to Jellyfin, so play counts and history stay in sync.
