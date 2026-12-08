@@ -32,11 +32,15 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
   </tr>
   <tr>
     <td width="50%"><img src="assets/screenshot-radios.png" alt="Radio and mixes"><br><sub>Radio &amp; mixes</sub></td>
-    <td width="50%"><img src="assets/screenshot-compact.png" alt="Compact player"><br><sub>Compact window and Android layout</sub></td>
+    <td width="50%"><img src="assets/screenshot-settings.png" alt="Settings"><br><sub>Settings, with search</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/screenshot-welcome.png" alt="First-time setup"><br><sub>First-time setup</sub></td>
+    <td width="50%"><img src="assets/screenshot-compact.png" alt="Compact player"><br><sub>Android layout: three separate screens</sub></td>
   </tr>
 </table>
 
-<sub>Album art in the screenshots is demo preview artwork.</sub>
+<sub>Album art in the screenshots is made-up demo artwork.</sub>
 
 ---
 
@@ -64,6 +68,9 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
 - Drag-to-reorder queue, play next / add to queue, shuffle, repeat all / one
 - Your queue and position come back when you reopen the app
 - If a format won't play directly, Jellyamp automatically asks the server for an MP3 version
+- **Sleep timer**: stop after 15–90 minutes (the music fades out gently) or at the end of the current track
+- **Quick skip** buttons to jump back and forward inside a track (5–60 s), great for long mixes and audiobooks
+- **Playback speed** from 0.75× to 1.5× without changing the pitch
 
 ### 📻 Radios & mixes
 - **Library Radio**: a smart shuffle that spaces out artists
@@ -72,7 +79,7 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
 - **Time Travel Radio**: every decade from the 50s to the 20s
 - **Genre**, **artist**, **album** and **track radio**
 - **Mix Builder**: pick a few artists and get one endless blended mix
-- **Guest DJ**: slips related tracks into whatever you're playing
+- **Guest DJ**: slips related tracks into whatever you're playing, in 6 styles: Kindred spirits, Back catalog, Double shot, Crate digger, Old flames and Wildcard
 - **Keep the music going**: when the queue ends, similar music keeps playing
 
 ### 📚 Library
@@ -83,9 +90,17 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
 - Love tracks, albums and artists; create playlists and add to them
 - Colors from the album art drive the backgrounds and accents
 
+### 🎨 Look & feel
+- **Themes**: Dark, Black (OLED), Light or White, or follow your system's light/dark setting
+- Make text smaller or bigger, and choose small, medium or large album covers
+- Background style behind the player: moving colors, still colors or plain
+- Choose what the player shows: audio-quality badge, album year, volume slider
+- A **Settings** screen with clear categories, a description for every setting, and a search box that finds any setting
+
 ### 📴 Offline & casting
 - **Download** albums, playlists or tracks (original file or a smaller transcode) and play them with no connection
 - Switches to offline mode automatically when the server can't be reached
+- **Prefer downloaded copies** even when you're online, and a separate streaming quality for mobile data (Android)
 - **Play on another device**: send your queue to any Jellyfin player (TV, phone, browser) and control it from Jellyamp
 - **Be a cast target**: other Jellyfin apps can play to and control Jellyamp
 
@@ -94,11 +109,13 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
 - Drag by the top edge, **right-click the top edge** for minimize / maximize / always-on-top / close
 - **Pull-down arrow** (or drag the player down) to go back
 - Mini player that stays on top
+- **Show on all desktops** when you switch virtual desktops
+- **Keep the screen on** while music is playing
 - OS media keys and now-playing controls
 - **Android**: background playback with notification and lock-screen controls, Bluetooth and headset buttons
 
 ### 🔐 Sign-in
-Username & password or **Quick Connect**. Playback is reported to Jellyfin, so play counts and history stay in sync.
+A short **welcome setup** walks you through signing in, picking your music library and choosing your look and sound. Username & password or **Quick Connect**. Playback is reported to Jellyfin, so play counts and history stay in sync.
 
 ## Download & install
 
@@ -111,7 +128,7 @@ Get the latest version from **[Releases](https://github.com/g-nit/jellyamp/relea
 | Debian / Ubuntu | `Jellyamp_x.y.z_amd64.deb` | Also `arm64`. Raspberry Pi 32-bit: use Docker |
 | Fedora / openSUSE | `Jellyamp-x.y.z-1.x86_64.rpm` | |
 | Any Linux | `Jellyamp_x.y.z_amd64.AppImage` | |
-| Android 7.0+ | `Jellyamp_x.y.z_android.apk` | All phone CPUs in one file |
+| Android 7.0+ | `Jellyamp_x.y.z_android_universal.apk` | Universal: every phone CPU (ARM 64-bit, ARM 32-bit, x86) in one file |
 | Docker | `ghcr.io/g-nit/jellyamp` | Web player for every Linux architecture |
 
 ### Windows
