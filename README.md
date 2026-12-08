@@ -36,7 +36,7 @@ Radios, mixes, gapless playback, crossfades, loudness leveling, lyrics and offli
   </tr>
 </table>
 
-<sub>Album art in the screenshots is made-up demo artwork.</sub>
+<sub>Album art in the screenshots is demo preview artwork.</sub>
 
 ---
 
